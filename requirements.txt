@@ -1,0 +1,9 @@
+# Pinned to the versions the model was trained/saved with (see model_metadata.json)
+xgboost==2.1.4
+scikit-learn==1.5.2
+numpy
+scipy
+joblib
+nltk
+flask>=3.0
+gunicorn>=22.0
